@@ -1,9 +1,120 @@
 {
+  "landing": {
+    "start": "Mulai proyek",
+    "nav": {
+      "label": "Navigasi utama",
+      "footer": "Navigasi bawah",
+      "services": "Layanan",
+      "portfolio": "Portofolio",
+      "process": "Proses",
+      "contact": "Kontak",
+      "openMenu": "Buka menu",
+      "closeMenu": "Tutup menu",
+      "skip": "Lewati ke konten"
+    },
+    "hero": {
+      "kicker": "Studio pengembangan aplikasi",
+      "title": "Aplikasi yang sesuai",
+      "accent": "cara kerja Anda.",
+      "description": "Kami merancang dan membuat website, aplikasi Android dan iOS, serta aplikasi desktop untuk bisnis dan tim produk.",
+      "work": "Lihat portofolio",
+      "location": "Berbasis di Jakarta, melayani klien di berbagai negara"
+    },
+    "services": {
+      "title": "Layanan pengembangan",
+      "description": "Dari website untuk pelanggan hingga aplikasi operasional harian, kami mengembangkan produk sesuai kebutuhan penggunanya.",
+      "web": {
+        "short": "Web",
+        "name": "Pengembangan Web",
+        "description": "Jangkau pelanggan dan bantu tim Anda bekerja lewat aplikasi yang mudah diakses dari browser.",
+        "examples": [
+          "Website bisnis dan toko online",
+          "Dasbor dan portal pelanggan",
+          "Backend dan integrasi API"
+        ],
+        "action": "Diskusikan proyek web"
+      },
+      "mobile": {
+        "short": "Android & iOS",
+        "name": "Aplikasi Android & iOS",
+        "description": "Jangkau pelanggan lewat ponsel atau bantu tim lapangan bekerja saat bepergian.",
+        "examples": [
+          "Aplikasi pelanggan dan karyawan",
+          "Notifikasi push dan sinkronisasi offline",
+          "Rilis di App Store dan Google Play"
+        ],
+        "action": "Diskusikan proyek mobile"
+      },
+      "desktop": {
+        "short": "Desktop",
+        "name": "Aplikasi Desktop",
+        "description": "Permudah pekerjaan harian dengan aplikasi yang berjalan di Windows, macOS, dan Linux.",
+        "examples": [
+          "Aplikasi kasir dan administrasi",
+          "Alur kerja offline dan penyimpanan lokal",
+          "Integrasi printer dan pemindai barcode"
+        ],
+        "action": "Diskusikan proyek desktop"
+      }
+    },
+    "work": {
+      "title": "Proyek yang kami kerjakan",
+      "description": "Lihat aplikasi yang kami bangun untuk membantu tim menjalankan operasional sehari-hari.",
+      "details": "Detail proyek",
+      "technologies": "Teknologi",
+      "visit": "Lihat proyek",
+      "visitProject": "Lihat proyek {{title}}",
+      "showAll": "Tampilkan semua proyek",
+      "showLess": "Tampilkan lebih sedikit proyek",
+      "stokinventory": "Aplikasi web untuk memantau inventaris, merencanakan anggaran, dan melihat stok secara langsung.",
+      "kasirinApp": "Aplikasi kasir Android untuk usaha ritel kecil, dengan transaksi offline dan login biometrik."
+    },
+    "process": {
+      "title": "Dari kebutuhan hingga rilis",
+      "description": "Kami menyepakati lingkup pekerjaan sejak awal dan rutin menampilkan demo agar Anda bisa memberi masukan.",
+      "scope": {
+        "title": "Tentukan lingkup",
+        "description": "Kami membahas alur kerja, pengguna, dan tujuan Anda, lalu menentukan fitur yang dikerjakan terlebih dahulu."
+      },
+      "design": {
+        "title": "Tinjau prototipe",
+        "description": "Coba tampilan dan alur utama, lalu beri masukan sebelum pengembangan dimulai."
+      },
+      "build": {
+        "title": "Kembangkan dan uji",
+        "description": "Lihat demo aplikasi saat kami mengembangkan dan mengujinya di perangkat sasaran."
+      },
+      "launch": {
+        "title": "Rilis dan serah terima",
+        "description": "Kami membantu merilis aplikasi dan menyerahkan kode serta dokumentasi."
+      }
+    },
+    "contact": {
+      "title": "Ceritakan aplikasi yang Anda butuhkan.",
+      "description": "Ceritakan masalah yang ingin diselesaikan, siapa penggunanya, dan kapan aplikasi dibutuhkan. Kami akan menghubungi Anda untuk membahas lingkup dan estimasi biaya.",
+      "formLabel": "Formulir konsultasi proyek",
+      "name": "Nama",
+      "email": "Email",
+      "platform": "Jenis proyek",
+      "choosePlatform": "Tentukan bersama",
+      "budget": "Anggaran (opsional)",
+      "budgetPlaceholder": "Perkiraan anggaran Anda",
+      "message": "Deskripsi proyek",
+      "messagePlaceholder": "Apa fungsi aplikasinya? Siapa yang akan menggunakannya?",
+      "optional": "Tambahkan perusahaan atau telepon (opsional)",
+      "company": "Perusahaan",
+      "companyPlaceholder": "Nama perusahaan Anda",
+      "phone": "Telepon",
+      "send": "Kirim permintaan proyek",
+      "sent": "Permintaan Anda sudah terkirim. Kami akan menghubungi Anda lewat email.",
+      "emptyBrief": "Jelaskan proyek Anda sebelum mengirim formulir."
+    }
+  },
   "seo": {
     "home": {
-      "title": "Alvine IT Solution — Software House & Solusi Digital",
-      "description": "Kami membangun aplikasi desktop, website, RESTful API, dan aplikasi mobile. Software house di Indonesia yang menyediakan solusi digital custom untuk bisnis Anda.",
-      "ogImage": "/og/og-home.png"
+      "title": "Jasa Pembuatan Website, Aplikasi Android, iOS & Desktop | Alvine IT Solution",
+      "description": "Alvine IT Solution merancang dan mengembangkan website, aplikasi web, aplikasi Android dan iOS, serta aplikasi desktop untuk bisnis.",
+      "ogImage": "/og/og-software-studio.png"
     },
     "services": {
       "title": "Layanan — Aplikasi Desktop, Web, API & Mobile | Alvine IT Solution",

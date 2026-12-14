@@ -1,9 +1,120 @@
 {
+  "landing": {
+    "start": "Start a project",
+    "nav": {
+      "label": "Main navigation",
+      "footer": "Footer navigation",
+      "services": "Services",
+      "portfolio": "Work",
+      "process": "Process",
+      "contact": "Contact",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu",
+      "skip": "Skip to content"
+    },
+    "hero": {
+      "kicker": "Custom software studio",
+      "title": "Software built",
+      "accent": "for the way you work.",
+      "description": "We design and build websites, Android and iOS apps, and desktop software for businesses and product teams.",
+      "work": "Explore our work",
+      "location": "Based in Jakarta, working worldwide"
+    },
+    "services": {
+      "title": "What we build",
+      "description": "From a customer-facing website to the app your team uses every day, we build for the people who will use it.",
+      "web": {
+        "short": "Web",
+        "name": "Web Development",
+        "description": "Reach customers and give your team tools they can use in any browser.",
+        "examples": [
+          "Business websites and storefronts",
+          "Dashboards and customer portals",
+          "Backend and API integrations"
+        ],
+        "action": "Discuss a web project"
+      },
+      "mobile": {
+        "short": "Android & iOS",
+        "name": "Android & iOS Apps",
+        "description": "Put your service in customers’ hands or give field teams an app they can use on the move.",
+        "examples": [
+          "Customer and employee apps",
+          "Push notifications and offline sync",
+          "App Store and Google Play releases"
+        ],
+        "action": "Discuss a mobile project"
+      },
+      "desktop": {
+        "short": "Desktop",
+        "name": "Desktop Applications",
+        "description": "Bring everyday workflows to Windows, macOS, and Linux with software that runs on the device.",
+        "examples": [
+          "Point of sale and back-office tools",
+          "Offline workflows and local storage",
+          "Printer and barcode scanner integration"
+        ],
+        "action": "Discuss a desktop project"
+      }
+    },
+    "work": {
+      "title": "Projects we’ve built",
+      "description": "A look at the software we build for the people running day-to-day operations.",
+      "details": "Project details",
+      "technologies": "Technologies",
+      "visit": "View project",
+      "visitProject": "View {{title}} project",
+      "showAll": "Show all projects",
+      "showLess": "Show fewer projects",
+      "stokinventory": "A web app that lets teams track inventory, plan budgets, and see stock levels in real time.",
+      "kasirinApp": "An Android point-of-sale app for small retailers, with offline sales and biometric login."
+    },
+    "process": {
+      "title": "From brief to launch",
+      "description": "We agree on the scope up front and share working demos so you can guide the build.",
+      "scope": {
+        "title": "Define the scope",
+        "description": "We discuss your workflow, users, and goals, then agree on what to build first."
+      },
+      "design": {
+        "title": "Review a prototype",
+        "description": "Walk through the main screens and give feedback before development."
+      },
+      "build": {
+        "title": "Build and test",
+        "description": "See working demos while we build and test on your target devices."
+      },
+      "launch": {
+        "title": "Launch and hand over",
+        "description": "We help you deploy the app and hand over the code and documentation."
+      }
+    },
+    "contact": {
+      "title": "Tell us what you want to build.",
+      "description": "Share the problem you want to solve, who will use the app, and when you need it. We’ll follow up to discuss the scope and an estimate.",
+      "formLabel": "Project inquiry",
+      "name": "Name",
+      "email": "Email",
+      "platform": "Project type",
+      "choosePlatform": "Let’s decide together",
+      "budget": "Budget (optional)",
+      "budgetPlaceholder": "Your estimated range",
+      "message": "Project brief",
+      "messagePlaceholder": "What should the app do? Who will use it?",
+      "optional": "Add company or phone (optional)",
+      "company": "Company",
+      "companyPlaceholder": "Your company name",
+      "phone": "Phone",
+      "send": "Send project inquiry",
+      "sent": "Your inquiry was sent. We’ll follow up by email.",
+      "emptyBrief": "Please describe your project before sending."
+    }
+  },
   "seo": {
     "home": {
-      "title": "Alvine IT Solution — Scalable MVPs & Mobile Apps for Startups",
-      "description": "We ship scalable MVPs & high-performance mobile apps in 6–8 weeks. React Native, Next.js, Laravel & Go. Weekly demos, overlap with US/EU hours.",
-      "ogImage": "/og/og-home.png"
+      "title": "Web, Android, iOS & Desktop App Development | Alvine IT Solution",
+      "description": "Alvine IT Solution designs and builds websites, web applications, Android and iOS apps, and desktop software for businesses and product teams.",
+      "ogImage": "/og/og-software-studio.png"
     },
     "services": {
       "title": "Services — Desktop, Web, API & Mobile Apps | Alvine IT Solution",

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { useTranslation } from "react-i18next";
 
 const SITE_URL = "https://alvineitsolutions.com";
 
@@ -18,14 +19,14 @@ function JsonLd({ data }: { data: object }) {
 }
 
 export default function Seo() {
+  const { t } = useTranslation();
   const organization = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Alvine IT Solution",
     url: SITE_URL,
     logo: `${SITE_URL}/favicon.svg`,
-    description:
-      "Software house building desktop apps, websites, RESTful APIs, and mobile apps for businesses.",
+    description: t("seo.home.description"),
     contactPoint: {
       "@type": "ContactPoint",
       contactType: "sales",
@@ -39,11 +40,6 @@ export default function Seo() {
     name: "Alvine IT Solution",
     url: SITE_URL,
     inLanguage: ["en", "id", "zh"],
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${SITE_URL}/?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
   };
 
   return (
