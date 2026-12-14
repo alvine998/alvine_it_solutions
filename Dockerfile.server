@@ -1,4 +1,4 @@
-FROM oven/bun:1 AS base
+FROM oven/bun:1 AS build
 WORKDIR /app
 
 # Use explicit lockfile name — wildcard COPY fails if no match
@@ -8,13 +8,21 @@ RUN bun install --frozen-lockfile
 COPY server/ .
 RUN bun build index.ts --outdir=./dist --target=node
 
+FROM oven/bun:1 AS prod-deps
+WORKDIR /app
+COPY server/package.json server/bun.lock ./
+RUN bun install --frozen-lockfile --production
+
 FROM oven/bun:1-slim AS production
 WORKDIR /app
 
-COPY --from=base /app/dist ./dist
-COPY --from=base /app/node_modules ./node_modules
-COPY --from=base /app/package.json ./package.json
+COPY --from=build /app/dist ./dist
+COPY --from=prod-deps /app/node_modules ./node_modules
+COPY --from=build /app/package.json ./package.json
 
 EXPOSE 4005
+
+HEALTHCHECK --interval=15s --timeout=5s --start-period=15s --retries=5 \
+  CMD bun -e "const r=await fetch('http://127.0.0.1:4005/api/health'); if(!r.ok) process.exit(1);"
 
 CMD ["bun", "run", "dist/index.js"]
